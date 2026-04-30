@@ -3,71 +3,56 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TRENDING VIDEOS</title>
-    <link rel="stylesheet" href="trending.css" />
+    <title>Trending - YouTube</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <header class="topbar">
+      <div class="brand-row">
+        <button class="icon-button menu-button" type="button" aria-label="Open navigation"><span></span></button>
+        <a class="brand" href="index.html" aria-label="YouTube home">
+          <span class="brand-mark"></span>
+          <span class="brand-name">YouTube</span>
+        </a>
+      </div>
+      <form class="search-form" action="search" method="get">
+        <input type="search" name="q" placeholder="Search" aria-label="Search" />
+        <button class="search-button" type="submit" aria-label="Search"></button>
+      </form>
+      <div class="top-actions">
+        <button class="icon-button create-button" type="button" aria-label="Create"></button>
+        <button class="icon-button bell-button" type="button" aria-label="Notifications"></button>
+        <a class="avatar-button" href="account.html" aria-label="Account">A</a>
+      </div>
+    </header>
 
-     <div class="page">
-        <button class="menu-toggle" type="button" aria-label="Toggle menu" ></button>
-        <header class="site-header">
-            <h1>YouTube Clone</h1>
-            <nav class="main-nav" aria-label="Main navigation">
-                <ul>
-                    <li><a href="#content">Home</a></li>
-                    <li><a href="recommended.html" >Recommended</a></li>
-                    <li><a href="trending.html">Trending</a></li>
-                    <li><a href="#subscriptions">Subscriptions</a></li>
-                    <li><a href="account.html" target=" _blank" rel="noopener noreferrer">Account</a></li>
-                </ul>
-            </nav>
-        </header>
-    </div>
+    <aside class="sidebar" aria-label="Primary navigation">
+      <a class="side-link" href="index.html"><span class="home-icon"></span>Home</a>
+      <a class="side-link" href="recommended.html"><span class="shorts-icon"></span>Shorts</a>
+      <a class="side-link" href="#subscriptions"><span class="subs-icon"></span>Subscriptions</a>
+      <a class="side-link" href="account.html"><span class="you-icon"></span>You</a>
+      <a class="side-link active" href="trending.html"><span class="trend-icon"></span>Trending</a>
+    </aside>
 
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
-    <article class="video-card">
-      <img src="thumbnail1.jpg" alt="Preview for Video Title 1" />
-      <h3>video title 1</h3>
-      <p>Channel Name</p>
-    </article>
+    <main class="app-shell">
+      <nav class="chips" aria-label="Topics">
+        <a class="chip" href="index.html">All</a>
+        <a class="chip" href="recommended.html">Recommended</a>
+        <a class="chip active" href="trending.html">Trending</a>
+        <a class="chip" href="#music">Music</a>
+        <a class="chip" href="#movies">Movies</a>
+        <a class="chip" href="#gaming">Gaming</a>
+        <a class="chip" href="#news">News</a>
+      </nav>
+
+      <section class="video-grid" aria-label="Trending videos">
+        <article class="video-card"><div class="thumbnail thumb-red"><span class="duration">7:09</span></div><div class="video-meta"><div class="channel-avatar">T</div><div><h2>The video everyone is opening first today</h2><p>Trending Daily</p><p>3.4M views | 8 hours ago</p></div></div></article>
+        <article class="video-card"><div class="thumbnail thumb-orange"><span class="duration">4:58</span></div><div class="video-meta"><div class="channel-avatar">N</div><div><h2>Major creator update goes viral overnight</h2><p>Now Streaming</p><p>5.1M views | 1 day ago</p></div></div></article>
+        <article class="video-card"><div class="thumbnail thumb-purple"><span class="duration">21:44</span></div><div class="video-meta"><div class="channel-avatar">G</div><div><h2>Gaming highlights that took over the homepage</h2><p>Game Loop</p><p>2.2M views | 2 days ago</p></div></div></article>
+        <article class="video-card"><div class="thumbnail thumb-blue"><span class="duration">13:02</span></div><div class="video-meta"><div class="channel-avatar">M</div><div><h2>Music video premiere with a massive first hour</h2><p>Music Channel</p><p>9.8M views | 3 days ago</p></div></div></article>
+        <article class="video-card"><div class="thumbnail thumb-green"><span class="duration">10:33</span></div><div class="video-meta"><div class="channel-avatar">L</div><div><h2>Live stream moments clipped by everyone</h2><p>Live Watch</p><p>781K views | 12 hours ago</p></div></div></article>
+        <article class="video-card"><div class="thumbnail thumb-cyan"><span class="duration">15:18</span></div><div class="video-meta"><div class="channel-avatar">R</div><div><h2>Ranking the uploads that defined the week</h2><p>Recap Room</p><p>1.7M views | 5 days ago</p></div></div></article>
+      </section>
+    </main>
   </body>
 </html>
