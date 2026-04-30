@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <button class="menu-toggle" type="button" aria-label="Toggle menu" ></button>
+        <header class="site-header">
+            <h1>YouTube Clone</h1>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                <form action="search" method="get">
+                    <input type="text" name="q" placeholder="Search videos..."required  aria-label="Search videos">
+                    <button type="submit">Search</button>
+                </form>
+                    <li><a href="#content">Home</a></li>
+                    <li><a href="recommended.html" >Recommended</a></li>
+                    <li><a href="trending.html">Trending</a></li>
+                    <li><a href="#subscriptions">Subscriptions</a></li>
+                    <li><a href="account.html" target=" _blank" rel="noopener noreferrer">Account</a></li>
+                    <button type="submit">Create</button>
+                </ul>
+               
+            </nav>
+        </header>
+    </div>
+
+<div class="videos-grid">
+        <div class="section">
+                <h2>Recommended Videos</h2>
+                <article class="video-card" data-href="recommended.html" tabindex="0" role="link" aria-label="Open recommended videos page">
+                    <img src="thumbnail1.jpg" alt="Preview for Video Title 1">
+                    <h3>Recommended</h3>
+                    <p>Channel Name</p>
+                </article>
+        </div>
+
+            <div class="section">
+                <h2>Trending</h2>
+                <article class="video-card" id="trending" data-href="trending.html" tabindex="0" role="link" aria-label="Open trending videos page">
+                    <img src="thumbnail1.jpg" alt="Preview for Trending Video">
+                    <h3>Trending Video</h3>
+                    <p>Popular Channel</p>
+                </article>
+            </div>
+
+                <div class="section">
+                <h2>Subscribed</h2>
+                    <article class="video-card" id="subscribed" data-href="account.html" tabindex="0" role="link" aria-label="Open account page">
+                    <img src="thumbnail1.jpg" alt="Preview for Subscribed Video">
+                    <h3>Subscribed Video</h3>
+                    <p>Subscribed Channels</p>
+                </article>
+                </div>
+
+            <div class="section">
+                <h2>Videos</h2>
+                <article class="video-card" data-href="account.html" tabindex="0" role="link" aria-label="Open account page">
+                    <img src="thumbnail1.jpg" alt="Preview for Videos">
+                    <h3>Videos</h3>
+                    <p>Another Creator</p>
+                </article>
+             </div>
+</div>
+    <script>
+        const cards = document.querySelectorAll(".video-card[data-href]");
+
+        cards.forEach((card) => {
+            const destination = card.dataset.href;
+
+            card.addEventListener("click", () => {
+                window.location.href = destination;
+            });
+
+            card.addEventListener("keydown", (event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    window.location.href = destination;
+                }
+            });
+        });
+    </script>
+    </div>
+</body>
+</html>
